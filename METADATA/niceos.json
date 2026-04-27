@@ -1,0 +1,113 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-www-robotrules:perl-www-robotrules:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(AnyDBM_File)",
+      "perl(Carp)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Fcntl)",
+      "perl(URI) >= 1.10",
+      "perl(strict)",
+      "perl(vars)"
+    ],
+    "Conflicts": [
+      "perl-libwww-perl < 6"
+    ],
+    "Requires": [
+      "coreutils",
+      "perl(URI) >= 1.10",
+      "perl-Test-Harness",
+      "perl-WWW-RobotRules = 6.02-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-WWW-RobotRules@6.02-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "68bc5fe79787becbfc9f6f20ad338da7ddea5c67ed097cbbf93f19d1980f54b3",
+  "metadata_format": 2,
+  "package_dir": "perl-WWW-RobotRules",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-WWW-RobotRules.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "WWW-RobotRules-6.02.tar.gz",
+        "gost12": "9cf66cc49a341cef93c92598c58e0d73e73aa476c1cda17868f3ddf27e6f2ecb",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "WWW-RobotRules-6.02.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/G/GA/GAAS/WWW-RobotRules-6.02.tar.gz",
+        "sha256": "46b502e7a288d559429891eeb5d979461dd3ecc6a5c491ead85d165b6e03a51e",
+        "size": 9059,
+        "token": "https://cpan.metacpan.org/authors/id/G/GA/GAAS/WWW-RobotRules-6.02.tar.gz",
+        "wanted": "WWW-RobotRules-6.02.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "6.02-1",
+    "gost12": "bfce89e1a5532c6bf1068d8d534566de09f50263006c7b7cf6ee91233c5c3300",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-WWW-RobotRules",
+    "preprocessed_sha256": "330405a43c568247ddc2b228a45b7819e53b870cae5e0aeeb3030f96fe04d86a",
+    "release": "1",
+    "sha256": "bb55dfa033e9de0987819a16007fa3deb7c49e736bd3055ebafd318b32b411b5",
+    "summary": "robots.txt-derived permissions database",
+    "url": "https://metacpan.org/release/WWW-RobotRules",
+    "version": "6.02"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

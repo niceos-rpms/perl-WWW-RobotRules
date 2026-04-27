@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/WWW-RobotRules"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-WWW-RobotRules",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-WWW-RobotRules"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.02-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bb55dfa033e9de0987819a16007fa3deb7c49e736bd3055ebafd318b32b411b5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "68bc5fe79787becbfc9f6f20ad338da7ddea5c67ed097cbbf93f19d1980f54b3"
+        }
+      ],
+      "purl": "pkg:rpm/perl-WWW-RobotRules@6.02-1",
+      "type": "library",
+      "version": "6.02-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "46b502e7a288d559429891eeb5d979461dd3ecc6a5c491ead85d165b6e03a51e"
+        }
+      ],
+      "name": "WWW-RobotRules-6.02.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/G/GA/GAAS/WWW-RobotRules-6.02.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "WWW-RobotRules-6.02.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/WWW-RobotRules"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-WWW-RobotRules",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-WWW-RobotRules"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.02-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bb55dfa033e9de0987819a16007fa3deb7c49e736bd3055ebafd318b32b411b5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "68bc5fe79787becbfc9f6f20ad338da7ddea5c67ed097cbbf93f19d1980f54b3"
+        }
+      ],
+      "purl": "pkg:rpm/perl-WWW-RobotRules@6.02-1",
+      "type": "library",
+      "version": "6.02-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

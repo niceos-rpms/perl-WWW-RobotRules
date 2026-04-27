@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "WWW-RobotRules-6.02.tar.gz",
+      "gost12": "9cf66cc49a341cef93c92598c58e0d73e73aa476c1cda17868f3ddf27e6f2ecb",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "WWW-RobotRules-6.02.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/G/GA/GAAS/WWW-RobotRules-6.02.tar.gz",
+      "sha256": "46b502e7a288d559429891eeb5d979461dd3ecc6a5c491ead85d165b6e03a51e",
+      "size": 9059,
+      "token": "https://cpan.metacpan.org/authors/id/G/GA/GAAS/WWW-RobotRules-6.02.tar.gz",
+      "wanted": "WWW-RobotRules-6.02.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-WWW-RobotRules",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "6.02-1",
+    "name": "perl-WWW-RobotRules",
+    "release": "1",
+    "version": "6.02"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-WWW-RobotRules.spec",
+    "gost12": "bfce89e1a5532c6bf1068d8d534566de09f50263006c7b7cf6ee91233c5c3300",
+    "preprocessed_sha256": "330405a43c568247ddc2b228a45b7819e53b870cae5e0aeeb3030f96fe04d86a",
+    "sha256": "bb55dfa033e9de0987819a16007fa3deb7c49e736bd3055ebafd318b32b411b5"
+  }
+}
